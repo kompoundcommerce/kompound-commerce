@@ -571,31 +571,18 @@
       "date": "2026-11-28",
       "readTime": 5,
       "series": "operator-playbook"
-    }
-  ],
-  "queue": [
+    },
     {
       "slug": "amazon-workflows-seller-assistant",
       "title": "Amazon Workflows: Automating Seller Central Tasks in Plain English",
-      "description": "What Amazon Workflows in Seller Assistant can automate, and what to set up before you turn it on.",
       "category": "blog",
-      "tag": "Playbook",
-      "series": "operator-playbook",
       "emoji": "⚙️",
-      "keywords": "amazon workflows, amazon seller assistant, seller central automation, amazon buyer messages ai",
-      "source": {
-        "name": "Mansour Norouzi",
-        "role": "Partner & Director of Advertising, Incrementum Digital",
-        "profile": "https://www.linkedin.com/in/mansournorouzi/"
-      },
-      "brief": [
-        "Oct 9, 2026: Amazon announced Workflows at Accelerate and it's showing up in accounts. It lives inside Seller Assistant. You describe a job in plain English; it draws the steps, shows the plan, and waits for approval before anything runs.",
-        "He asked for a buyer message responder. It laid out every step, flags A-to-Z claims and safety issues for him to handle himself, reads his past replies so drafts sound like him, and asked: drafts only, or send each after approval?",
-        "Favorite part: the Knowledge Base. Upload up to 100 documents about your business (reply rules, return policy, product FAQs, SOPs) and attach them to any workflow. That's the difference between a generic assistant and one that knows how you run things.",
-        "Related: Jun 30, 2026, Amazon removed the ability to contact customers who left critical reviews (communication policy), so fast, accurate buyer-message replies matter more.",
-        "Reader takeaway: start with a repetitive, low-risk job; keep sensitive cases with a human; build the Knowledge Base first."
-      ]
-    },
+      "date": "2026-11-29",
+      "readTime": 5,
+      "series": "operator-playbook"
+    }
+  ],
+  "queue": [
     {
       "slug": "amazon-brand-registry-benefits-guide",
       "title": "Amazon Brand Registry: Everything It Unlocks and How to Enroll",
